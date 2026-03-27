@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>TopBestAI | Ultimate AI Tools Directory 2026</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='grad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%233b82f6'/%3E%3Cstop offset='100%25' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M50 10 L80 25 L80 55 C80 75 65 88 50 95 C35 88 20 75 20 55 L20 25 L50 10Z' fill='url(%23grad)' stroke='white' stroke-width='1.5'/%3E%3Cpath d='M30 35 L38 28 L50 42 L62 28 L70 35 L65 50 L35 50 L30 35Z' fill='%23FFD966' stroke='white' stroke-width='1.2'/%3E%3Ctext x='50' y='75' text-anchor='middle' fill='white' font-size='22' font-weight='bold' font-family='Arial'%3EAI%3C/text%3E%3C/svg%3E">
+  
+  <!-- SEO & Open Graph -->
+  <meta name="description" content="TopBestAI – The #1 directory for AI tools. Explore 70+ categories, 1000+ tools, real ratings, and likes.">
+  <meta name="keywords" content="AI tools, artificial intelligence, AI directory, best AI tools">
+  <meta name="author" content="TopBestAI">
+  <meta property="og:title" content="TopBestAI | Ultimate AI Tools Directory">
+  <meta property="og:description" content="Discover the finest AI tools handpicked for your needs.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='grad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%233b82f6'/%3E%3Cstop offset='100%25' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M50 10 L80 25 L80 55 C80 75 65 88 50 95 C35 88 20 75 20 55 L20 25 L50 10Z' fill='url(%23grad)' stroke='white' stroke-width='1.5'/%3E%3Cpath d='M30 35 L38 28 L50 42 L62 28 L70 35 L65 50 L35 50 L30 35Z' fill='%23FFD966'/%3E%3Ctext x='50' y='75' text-anchor='middle' fill='white' font-size='22' font-weight='bold'%3EAI%3C/text%3E%3C/svg%3E">
+  
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Navigation */
+    .navbar {
+      background: white;
+      border-bottom: 1px solid #e2e8f0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(8px);
+      background: rgba(255,255,255,0.95);
+    }
+    .nav-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 1rem 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+    .logo svg {
+      width: 40px;
+      height: 40px;
+    }
+    .logo span {
+      font-size: 1.5rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #0f172a, #3b82f6);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #334155;
+      font-weight: 500;
+      transition: 0.2s;
+      padding: 4px 0;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: #3b82f6;
+      border-bottom: 2px solid #3b82f6;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 48px 0 40px;
+      background: white;
+      border-radius: 0 0 32px 32px;
+      margin-bottom: 32px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+    }
+    .hero h1 {
+      font-size: 2.8rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #0f172a, #3b82f6);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      margin-bottom: 12px;
+    }
+    .hero p {
+      color: #475569;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .badge-stats {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 24px;
+      flex-wrap: wrap;
+    }
+    .stat {
+      background: #f1f5f9;
+      padding: 6px 16px;
+      border-radius: 40px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    /* Search Section */
+    .search-section {
+      margin: 24px 0 32px;
+    }
+    .search-wrapper {
+      display: flex;
+      max-width: 600px;
+      margin: 0 auto;
+      gap: 12px;
+    }
+    .search-input {
+      flex: 1;
+      padding: 14px 20px;
+      border: 1px solid #e2e8f0;
+      border-radius: 60px;
+      font-size: 1rem;
+      outline: none;
+      transition: 0.2s;
+    }
+    .search-input:focus {
+      border-color: #3b82f6;
+      box-shadow: 0 0 0 3px rgba(59,130,246,0.1);
+    }
+    .search-btn {
+      background: #0f172a;
+      border: none;
+      padding: 0 24px;
+      border-radius: 60px;
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .search-btn:hover {
+      background: #1e293b;
+    }
+
+    /* Categories */
+    .categories-bar {
+      margin: 24px 0 32px;
+      overflow-x: auto;
+      white-space: nowrap;
+      padding-bottom: 12px;
+    }
+    .categories-wrapper {
+      display: inline-flex;
+      gap: 12px;
+    }
+    .cat-chip {
+      background: white;
+      border: 1px solid #e2e8f0;
+      padding: 8px 20px;
+      border-radius: 40px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: 0.2s;
+    }
+    .cat-chip i {
+      color: #3b82f6;
+    }
+    .cat-chip.active {
+      background: #0f172a;
+      color: white;
+      border-color: #0f172a;
+    }
+    .cat-chip.active i {
+      color: white;
+    }
+    .cat-chip:hover {
+      background: #eef2ff;
+      transform: translateY(-2px);
+    }
+
+    /* Tools Grid */
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 28px;
+      margin-bottom: 60px;
+    }
+    .tool-card {
+      background: white;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.04);
+      border: 1px solid #eef2ff;
+      transition: all 0.3s;
+    }
+    .tool-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 30px -12px rgba(0,0,0,0.1);
+    }
+    .tool-img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+    .tool-content {
+      padding: 1.4rem;
+    }
+    .tool-name {
+      font-size: 1.35rem;
+      font-weight: 700;
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 6px;
+    }
+    .tool-cat-badge {
+      font-size: 0.65rem;
+      background: #eef2ff;
+      padding: 2px 10px;
+      border-radius: 30px;
+      color: #2563eb;
+    }
+    .rating-likes {
+      display: flex;
+      gap: 12px;
+      margin: 8px 0 12px;
+    }
+    .stars {
+      color: #f59e0b;
+      font-size: 0.8rem;
+    }
+    .like-stats {
+      background: #fff1f2;
+      padding: 2px 10px;
+      border-radius: 30px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: #e11d48;
+    }
+    .tool-desc {
+      color: #475569;
+      font-size: 0.85rem;
+      line-height: 1.45;
+      margin: 10px 0 16px;
+    }
+    .action-buttons {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+    .like-btn, .review-btn {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      padding: 6px 14px;
+      border-radius: 40px;
+      font-weight: 500;
+      font-size: 0.75rem;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .like-btn:hover {
+      background: #fff1f2;
+      border-color: #fecdd3;
+    }
+    .visit-link {
+      background: #0f172a;
+      color: white;
+      padding: 6px 16px;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.75rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-left: auto;
+    }
+    .visit-link:hover {
+      background: #1e293b;
+    }
+
+    /* Page Content */
+    .page-content {
+      display: none;
+      animation: fadeIn 0.3s ease;
+      background: white;
+      border-radius: 24px;
+      padding: 40px;
+      margin: 32px 0 60px;
+      border: 1px solid #eef2ff;
+    }
+    .page-content.active-page {
+      display: block;
+    }
+    .page-content h1 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+    .page-content h2 {
+      font-size: 1.5rem;
+      margin: 24px 0 12px;
+    }
+    .page-content p {
+      margin-bottom: 16px;
+      line-height: 1.6;
+      color: #334155;
+    }
+
+    /* Blog Grid */
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 28px;
+      margin-top: 20px;
+    }
+    .blog-card {
+      background: #f8fafc;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid #eef2ff;
+      transition: transform 0.2s;
+    }
+    .blog-card:hover {
+      transform: translateY(-4px);
+    }
+    .blog-img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .blog-content {
+      padding: 1.5rem;
+    }
+    .blog-title {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .blog-meta {
+      font-size: 0.75rem;
+      color: #64748b;
+      margin-bottom: 12px;
+    }
+    .blog-excerpt {
+      color: #475569;
+      line-height: 1.5;
+      margin-bottom: 16px;
+    }
+    .read-more {
+      color: #3b82f6;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .read-more:hover {
+      text-decoration: underline;
+    }
+
+    /* Contact Form */
+    .contact-form {
+      max-width: 600px;
+      margin: 20px auto 0;
+    }
+    .form-group {
+      margin-bottom: 20px;
+    }
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 500;
+    }
+    .form-group input, .form-group textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      font-family: inherit;
+      transition: 0.2s;
+    }
+    .form-group input:focus, .form-group textarea:focus {
+      outline: none;
+      border-color: #3b82f6;
+      box-shadow: 0 0 0 3px rgba(59,130,246,0.1);
+    }
+    .submit-btn {
+      background: #0f172a;
+      color: white;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 40px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .submit-btn:hover {
+      background: #1e293b;
+    }
+
+    /* Modal */
+    .modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.8);
+      z-index: 1000;
+      overflow-y: auto;
+      padding: 40px 20px;
+    }
+    .modal.active-modal {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .modal-content {
+      max-width: 800px;
+      width: 100%;
+      background: white;
+      border-radius: 32px;
+      padding: 40px;
+      position: relative;
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+    .modal-close {
+      position: absolute;
+      top: 20px;
+      right: 24px;
+      font-size: 28px;
+      cursor: pointer;
+      color: #64748b;
+    }
+    .modal-close:hover {
+      color: #0f172a;
+    }
+    .tool-link-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 20px 0;
+    }
+    .tool-link-item {
+      background: #f1f5f9;
+      padding: 8px 16px;
+      border-radius: 40px;
+      text-decoration: none;
+      color: #3b82f6;
+      font-weight: 500;
+      font-size: 0.85rem;
+      transition: 0.2s;
+    }
+    .tool-link-item:hover {
+      background: #3b82f6;
+      color: white;
+    }
+
+    /* Footer */
+    footer {
+      background: white;
+      border-top: 1px solid #e2e8f0;
+      margin-top: 48px;
+      padding: 32px 24px;
+    }
+    .footer-content {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 28px;
+    }
+    .footer-links a {
+      text-decoration: none;
+      color: #475569;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+    .footer-links a:hover {
+      color: #3b82f6;
+    }
+    .footer-copyright {
+      color: #64748b;
+      font-size: 0.8rem;
+      text-align: center;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 60px 20px;
+      background: white;
+      border-radius: 32px;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 0 16px;
+      }
+      .nav-container {
+        flex-direction: column;
+        text-align: center;
+      }
+      .nav-links {
+        justify-content: center;
+        gap: 20px;
+      }
+      .search-wrapper {
+        flex-direction: column;
+      }
+      .hero h1 {
+        font-size: 2rem;
+      }
+      .modal-content {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" data-page="home" class="logo">
+        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs><linearGradient id="navGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#3b82f6"/><stop offset="100%" stop-color="#8b5cf6"/></linearGradient></defs>
+          <path d="M50 10 L80 25 L80 55 C80 75 65 88 50 95 C35 88 20 75 20 55 L20 25 L50 10Z" fill="url(#navGrad)"/>
+          <path d="M30 35 L38 28 L50 42 L62 28 L70 35 L65 50 L35 50 L30 35Z" fill="#FFD966"/>
+          <text x="50" y="75" text-anchor="middle" fill="white" font-size="22" font-weight="bold">AI</text>
+        </svg>
+        <span>TopBestAI</span>
+      </a>
+      <div class="nav-links">
+        <a href="#" data-page="home">Home</a>
+        <a href="#" data-page="blog">Blog</a>
+        <a href="#" data-page="about">About</a>
+        <a href="#" data-page="contact">Contact</a>
+        <a href="#" data-page="privacy">Privacy Policy</a>
+        <a href="#" data-page="terms">Terms of Service</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <!-- Home Page -->
+    <div id="home-page" class="page-content active-page">
+      <div class="hero">
+        <h1>TopBestAI</h1>
+        <p>Explore the best and finest AI tools handpicked — top online tools of 2026. Find everything in one place.</p>
+        <div class="badge-stats">
+          <span class="stat"><i class="fas fa-layer-group"></i> 70+ Categories</span>
+          <span class="stat"><i class="fas fa-robot"></i> 1000+ AI Tools</span>
+          <span class="stat"><i class="fas fa-thumbs-up"></i> Real Ratings</span>
+        </div>
+      </div>
+
+      <div class="search-section">
+        <div class="search-wrapper">
+          <input type="text" id="searchInput" class="search-input" placeholder="🔍 Search by category or tool name...">
+          <button id="searchBtn" class="search-btn"><i class="fas fa-search"></i> Search</button>
+        </div>
+      </div>
+
+      <div class="categories-bar">
+        <div class="categories-wrapper" id="categoriesWrapper"></div>
+      </div>
+
+      <div id="toolsContainer" class="tools-grid"></div>
+    </div>
+
+    <!-- Blog Page -->
+    <div id="blog-page" class="page-content">
+      <h1>AI Insights & Updates</h1>
+      <p>The latest trends, tutorials, and tool reviews from the AI world.</p>
+      <div class="blog-grid" id="blog-grid"></div>
+    </div>
+
+    <!-- About Page -->
+    <div id="about-page" class="page-content">
+      <h1>About TopBestAI</h1>
+      <p>TopBestAI was founded in 2025 with a simple mission: to help professionals, creators, and enthusiasts find the perfect AI tools for their needs. We curate, review, and rank hundreds of AI applications across 70+ categories, ensuring you get unbiased, data-driven recommendations.</p>
+      <p>Our team consists of AI researchers, software engineers, and content creators who test each tool thoroughly. We believe in transparency—every rating and like reflects real user feedback and rigorous analysis.</p>
+      <h2>Why Trust Us?</h2>
+      <p>We don't just list tools; we evaluate them based on performance, usability, pricing, and community support. Our rankings are updated weekly to reflect the fast‑moving AI landscape.</p>
+      <h2>Our Vision</h2>
+      <p>To become the world's most comprehensive and trusted AI tools directory, empowering millions to leverage artificial intelligence for creativity, productivity, and innovation.</p>
+    </div>
+
+    <!-- Contact Page -->
+    <div id="contact-page" class="page-content">
+      <h1>Get in Touch</h1>
+      <p>Have questions, suggestions, or want to submit a tool? We'd love to hear from you.</p>
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+      </form>
+    </div>
+
+    <!-- Privacy Policy Page -->
+    <div id="privacy-page" class="page-content">
+      <h1>Privacy Policy</h1>
+      <p>Last updated: March 2026</p>
+      <p>At TopBestAI, we respect your privacy. This policy describes the types of information we may collect from you or that you may provide when you visit our website.</p>
+      <h2>Information We Collect</h2>
+      <p>We collect only anonymous usage data (via cookies) to improve your experience. No personal data is sold or shared with third parties. When you contact us via the form, we retain your email only to respond to your inquiry.</p>
+      <h2>Cookies</h2>
+      <p>We use cookies to analyze site traffic and customize content. You can disable cookies in your browser settings.</p>
+      <h2>Third-Party Links</h2>
+      <p>Our site contains affiliate links to external tools. Those sites have their own privacy policies, and we are not responsible for their practices.</p>
+      <h2>Your Consent</h2>
+      <p>By using our site, you consent to this privacy policy.</p>
+    </div>
+
+    <!-- Terms of Service Page -->
+    <div id="terms-page" class="page-content">
+      <h1>Terms of Service</h1>
+      <p>Welcome to TopBestAI. By accessing or using our website, you agree to be bound by these terms.</p>
+      <h2>Use of Content</h2>
+      <p>All content on this site is for informational purposes only. We do not guarantee the accuracy or completeness of any tool information. You use the tools at your own risk.</p>
+      <h2>Affiliate Disclosure</h2>
+      <p>TopBestAI participates in affiliate programs. We may earn commissions when you click on links and make purchases. This does not affect our reviews or rankings.</p>
+      <h2>Intellectual Property</h2>
+      <p>All original content, including reviews, rankings, and design, is owned by TopBestAI. You may not reproduce or distribute without permission.</p>
+      <h2>Changes to Terms</h2>
+      <p>We reserve the right to modify these terms at any time. Continued use of the site constitutes acceptance of the updated terms.</p>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-links">
+        <a href="#" data-page="home">Home</a>
+        <a href="#" data-page="blog">Blog</a>
+        <a href="#" data-page="about">About</a>
+        <a href="#" data-page="contact">Contact</a>
+        <a href="#" data-page="privacy">Privacy Policy</a>
+        <a href="#" data-page="terms">Terms of Service</a>
+      </div>
+      <div class="footer-copyright">
+        <i class="fas fa-chart-line"></i> TopBestAITOOLS &copy; 2025-2026. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal for Blog Posts -->
+  <div id="blogModal" class="modal">
+    <div class="modal-content">
+      <span class="modal-close">&times;</span>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script>
+    // ======================== TOOLS DATABASE ========================
+    const categoriesList = [
+      "AI for Coding", "AI for Writing", "AI for Video", "AI Chatbots", 
+      "AI for Image", "AI for SEO", "AI for Marketing", "AI for Audio"
+    ];
+
+    const toolNames = {
+      "AI for Coding": ["GitHub Copilot", "Cursor", "Tabnine", "Codeium", "Amazon CodeWhisperer", "Replit Ghostwriter", "Mutable AI", "AskCodi"],
+      "AI for Writing": ["Jasper", "Copy.ai", "Writesonic", "Rytr", "Frase", "Surfer SEO", "Wordtune", "Notion AI"],
+      "AI for Video": ["RunwayML", "Synthesia", "Descript", "HeyGen", "Pika Labs", "Kapwing AI", "VEED.IO", "Fliki"],
+      "AI Chatbots": ["ChatGPT", "Claude", "Perplexity", "Jasper Chat", "Pi AI", "Character.AI", "Replika", "YouChat"],
+      "AI for Image": ["Midjourney", "DALL·E 3", "Stable Diffusion", "Leonardo AI", "Adobe Firefly", "Playground AI", "NightCafe", "Craiyon"],
+      "AI for SEO": ["Surfer SEO", "SEMrush", "Ahrefs", "Moz Pro", "RankMath", "Yoast SEO", "Clearscope", "MarketMuse"],
+      "AI for Marketing": ["HubSpot AI", "Seventh Sense", "Phrasee", "Albert AI", "MarketMuse", "Frase", "Anyword", "Persado"],
+      "AI for Audio": ["Descript", "Adobe Podcast", "Krisp", "Otter.ai", "Murf AI", "Resemble AI", "Play.ht", "ElevenLabs"]
+    };
+
+    let masterTools = [];
+    let toolId = 1;
+    categoriesList.forEach(category => {
+      const names = toolNames[category] || [`${category} Tool 1`, `${category} Tool 2`];
+      names.forEach((name, idx) => {
+        const rating = (4 + Math.random() * 0.9).toFixed(1);
+        const likes = Math.floor(Math.random() * 8000) + 500;
+        masterTools.push({
+          id: toolId++,
+          name: name,
+          category: category,
+          rating: parseFloat(rating),
+          likes: likes,
+          desc: `Top-rated ${category} tool. ${name} helps you achieve outstanding results with cutting-edge AI.`,
+          image: `https://picsum.photos/id/${(toolId % 300) + 100}/400/200`,
+          url: `https://${name.toLowerCase().replace(/ /g, '')}.com`
+        });
+      });
+    });
+    masterTools.sort((a, b) => b.likes - a.likes);
+
+    // ======================== BLOG POSTS ========================
+    const blogPosts = [
+      { id: 1, title: "10 AI Tools That Will Revolutionize Your Workflow in 2026", date: "March 15, 2026", excerpt: "Discover the most impactful AI tools for productivity, creativity, and automation this year.", image: "https://picsum.photos/id/0/400/200", content: "<h2>The AI Revolution is Here</h2><p>Artificial intelligence has moved from novelty to necessity. In 2026, the tools below are transforming how we work, create, and solve problems.</p><h3>Top AI Tools</h3><ul><li>ChatGPT - Advanced conversational AI</li><li>GitHub Copilot - AI pair programmer</li><li>Midjourney - AI image generation</li><li>RunwayML - AI video editing</li><li>Jasper - AI writing assistant</li></ul><div class='tool-link-list'><a href='https://chat.openai.com' target='_blank' class='tool-link-item'>Try ChatGPT →</a><a href='https://github.com/features/copilot' target='_blank' class='tool-link-item'>Try Copilot →</a></div>" },
+      { id: 2, title: "How to Choose the Right AI Coding Assistant", date: "March 10, 2026", excerpt: "Compare GitHub Copilot, Cursor, Tabnine, and more.", image: "https://picsum.photos/id/1/400/200", content: "<h2>Your Guide to AI Coding Assistants</h2><p>AI coding assistants are revolutionizing software development. Here's how to choose:</p><ul><li>GitHub Copilot - Best for general use</li><li>Cursor - AI-native editing experience</li><li>Tabnine - Privacy-focused</li><li>Codeium - Best free alternative</li></ul><div class='tool-link-list'><a href='https://github.com/features/copilot' target='_blank' class='tool-link-item'>Try Copilot →</a><a href='https://cursor.sh' target='_blank' class='tool-link-item'>Try Cursor →</a></div>" },
+      { id: 3, title: "The Rise of AI Video Generation", date: "March 5, 2026", excerpt: "From RunwayML to Sora, explore AI video tools.", image: "https://picsum.photos/id/2/400/200", content: "<h2>AI Video Generation is Here</h2><p>Creating professional videos no longer requires a full production crew. Top tools:</p><ul><li>RunwayML - AI video editing</li><li>Synthesia - AI avatar videos</li><li>Descript - Edit video like a doc</li><li>HeyGen - Realistic AI avatars</li></ul><div class='tool-link-list'><a href='https://runwayml.com' target='_blank' class='tool-link-item'>Try Runway →</a><a href='https://www.synthesia.io' target='_blank' class='tool-link-item'>Try Synthesia →</a></div>" }
+    ];
+
+    // State
+    let activeCategory = null;
+    let currentSearchQuery = "";
+
+    // Render functions
+    function renderCategoryChips() {
+      const wrapper = document.getElementById('categoriesWrapper');
+      if (!wrapper) return;
+      wrapper.innerHTML = `<div class="cat-chip ${activeCategory === null ? 'active' : ''}" data-cat="all"><i class="fas fa-th-large"></i> All</div>`;
+      categoriesList.forEach(cat => {
+        const chip = document.createElement('div');
+        chip.className = `cat-chip ${activeCategory === cat ? 'active' : ''}`;
+        chip.setAttribute('data-cat', cat);
+        chip.innerHTML = `<i class="fas fa-cube"></i> ${cat}`;
+        chip.onclick = () => { activeCategory = cat; currentSearchQuery = ""; document.getElementById('searchInput').value = ""; renderCategoryChips(); renderTools(); };
+        wrapper.appendChild(chip);
+      });
+      document.querySelector('[data-cat="all"]').onclick = () => { activeCategory = null; currentSearchQuery = ""; document.getElementById('searchInput').value = ""; renderCategoryChips(); renderTools(); };
+    }
+
+    function renderTools() {
+      let filtered = masterTools.filter(t => (activeCategory === null || t.category === activeCategory) && (currentSearchQuery === "" || t.name.toLowerCase().includes(currentSearchQuery) || t.category.toLowerCase().includes(currentSearchQuery)));
+      filtered.sort((a,b) => b.likes - a.likes);
+      const container = document.getElementById('toolsContainer');
+      if (!container) return;
+      if (filtered.length === 0) { container.innerHTML = '<div class="empty-state">No tools found.</div>'; return; }
+      container.innerHTML = filtered.map(tool => `
+        <div class="tool-card">
+          <img class="tool-img" src="${tool.image}" alt="${tool.name}" onerror="this.src='https://placehold.co/400x200?text=AI+Tool'">
+          <div class="tool-content">
+            <div class="tool-name"><span>${tool.name}</span><span class="tool-cat-badge">${tool.category}</span></div>
+            <div class="rating-likes"><div class="stars">${'★'.repeat(Math.floor(tool.rating))}${tool.rating%1>=0.5?'½':''}${'☆'.repeat(5-Math.ceil(tool.rating))} <span style="font-size:0.75rem;">${tool.rating}</span></div><div class="like-stats"><i class="fas fa-heart"></i> <span class="like-count-${tool.id}">${tool.likes.toLocaleString()}</span> likes</div></div>
+            <div class="tool-desc">${tool.desc}</div>
+            <div class="action-buttons"><button class="like-btn" data-id="${tool.id}"><i class="fas fa-thumbs-up"></i> Like</button><button class="review-btn" data-name="${tool.name}"><i class="fas fa-star"></i> Review</button><a href="${tool.url}" target="_blank" class="visit-link">Visit <i class="fas fa-arrow-right"></i></a></div>
+          </div>
+        </div>
+      `).join('');
+      document.querySelectorAll('.like-btn').forEach(btn => {
+        btn.onclick = () => { const tool = masterTools.find(t => t.id == btn.dataset.id); if(tool) { tool.likes++; document.querySelector(`.like-count-${tool.id}`).innerText = tool.likes.toLocaleString(); } };
+      });
+      document.querySelectorAll('.review-btn').forEach(btn => { btn.onclick = () => alert(`⭐ Leave a review for ${btn.dataset.name}`); });
+    }
+
+    function renderBlog() {
+      const container = document.getElementById('blog-grid');
+      if (!container) return;
+      container.innerHTML = blogPosts.map(post => `
+        <div class="blog-card">
+          <img class="blog-img" src="${post.image}" alt="${post.title}">
+          <div class="blog-content">
+            <div class="blog-title">${post.title}</div>
+            <div class="blog-meta"><i class="far fa-calendar-alt"></i> ${post.date}</div>
+            <div class="blog-excerpt">${post.excerpt}</div>
+            <a class="read-more" data-id="${post.id}"><i class="fas fa-book-open"></i> Read more →</a>
+          </div>
+        </div>
+      `).join('');
+      document.querySelectorAll('.read-more').forEach(btn => {
+        btn.onclick = () => { const post = blogPosts.find(p => p.id == btn.dataset.id); if(post) openModal(post); };
+      });
+    }
+
+    function openModal(post) {
+      const modal = document.getElementById('blogModal');
+      document.getElementById('modalBody').innerHTML = `<h1 class="modal-title">${post.title}</h1><div class="modal-meta"><i class="far fa-calendar-alt"></i> ${post.date}</div><div class="modal-body">${post.content}</div>`;
+      modal.classList.add('active-modal');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() { document.getElementById('blogModal').classList.remove('active-modal'); document.body.style.overflow = ''; }
+
+    function showPage(pageId) {
+      document.querySelectorAll('.page-content').forEach(p => p.classList.remove('active-page'));
+      document.getElementById(`${pageId}-page`).classList.add('active-page');
+      document.querySelectorAll('.nav-links a, .footer-links a').forEach(link => {
+        link.classList.remove('active');
+        if(link.getAttribute('data-page') === pageId) link.classList.add('active');
+      });
+    }
+
+    // Initialize
+    function init() {
+      renderCategoryChips();
+      renderTools();
+      renderBlog();
+      document.getElementById('searchBtn').onclick = () => { currentSearchQuery = document.getElementById('searchInput').value.trim().toLowerCase(); renderTools(); };
+      document.getElementById('searchInput').onkeyup = (e) => { if(e.key === 'Enter') { currentSearchQuery = e.target.value.trim().toLowerCase(); renderTools(); } };
+      document.getElementById('contactForm').onsubmit = (e) => { e.preventDefault(); alert('Thank you for reaching out! We\'ll get back to you soon.'); e.target.reset(); };
+      document.querySelectorAll('.nav-links a, .footer-links a').forEach(link => { link.onclick = (e) => { e.preventDefault(); showPage(link.dataset.page); }; });
+      document.querySelector('.modal-close').onclick = closeModal;
+      document.getElementById('blogModal').onclick = (e) => { if(e.target === document.getElementById('blogModal')) closeModal(); };
+      showPage('home');
+    }
+    init();
+  </script>
+</body>
+</html>
